@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+.pytest_cache/
+
+storage/documents/*
+storage/database/*
+storage/qdrant/*
+storage/models/*
+
+!.gitkeep

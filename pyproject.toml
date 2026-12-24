@@ -1,0 +1,39 @@
+[project]
+name = "ai-academic-assistant"
+version = "0.1.0"
+description = "Local AI Academic Assistant powered by RAG"
+readme = "README.md"
+authors = [
+    { name = "Priyansu-Rout", email = "priyansurout369@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "cryptography>=51.0.1",
+    "httpx>=0.29.0",
+    "langchain>=1.7.0",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.6.0",
+    "langchain-groq>=1.2.1",
+    "langchain-ollama>=1.2.0",
+    "langchain-qdrant>=1.2.0",
+    "langchain-text-splitters>=1.2.0",
+    "pydantic-settings>=2.16.4",
+    "pypdf>=7.4.2",
+    "pytest>=9.2.0",
+    "python-dotenv>=1.2.4",
+    "qdrant-client>=1.15.1",
+    "sentence-transformers>=6.3.0",
+    "sqlalchemy>=2.1.10",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+ai-academic-assistant = "ai_academic_assistant:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
